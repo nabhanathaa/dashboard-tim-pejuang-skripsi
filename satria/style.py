@@ -43,14 +43,17 @@ html, body, .stApp, button, input, textarea, select {{ font-family: {FONT}; }}
 .brand {{ display:flex; align-items:center; gap:0.875rem; position:relative; z-index:1; }}
 .brand .logo {{ width:3.5rem; height:3.5rem; flex:none; }}
 .brand .eyebrow {{ color:{GOLD}; font-size:.66rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }}
-.brand .ttl {{ color:#fff; font-size:1.36rem; font-weight:800; letter-spacing:-.015em; line-height:1.12; }}
+.brand .ttl {{ color:#fff; font-size:1.36rem; font-weight:800; letter-spacing:-.015em; line-height:1.15; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }}
+.brand .ttl em {{ font-style:normal; font-size:.96rem; font-weight:700; letter-spacing:-.005em; }}
+.brand > div {{ min-width:0; }}
 .brand .ttl span {{ color:{GOLD}; }}
-.brand .sub {{ color:#b8c9e6; font-size:.77rem; margin-top:2px; }}
-.ident {{ text-align:right; line-height:1.3; position:relative; z-index:1; display:flex; gap:0.625rem; justify-content:flex-end; align-items:center; }}
+.brand .sub {{ color:#b8c9e6; font-size:.74rem; margin-top:2px; }}
+.brand .sub b {{ color:{GOLD}; font-weight:800; }}
+.ident {{ text-align:right; line-height:1.22; position:relative; z-index:1; display:flex; gap:0.625rem; justify-content:flex-end; align-items:center; }}
 .ident img {{ width:2.5rem; height:2.5rem; border-radius:50%; box-shadow:0 0 0 2px rgba(255,255,255,.18); }}
-.ident .nm {{ color:#fff; font-weight:800; font-size:.92rem; }}
-.ident .nim {{ color:#cfdcf2; font-size:.74rem; }}
-.ident .kp {{ color:{GOLD}; font-size:.68rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; }}
+.ident .nm {{ color:#fff; font-weight:800; font-size:.86rem; }}
+.ident .nim {{ color:#cfdcf2; font-size:.68rem; white-space:nowrap; }}
+.ident .kp {{ color:{GOLD}; font-size:.62rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; }}
 .st-key-hdr [data-testid="stButtonGroup"] button {{ background: rgba(255,255,255,.06); color:#d7e3f6; border-color: rgba(255,255,255,.16);
   font-weight:600; min-height:2.125rem; padding: 2px 0.75rem; }}
 .st-key-hdr [data-testid="stButtonGroup"] button:hover {{ background: rgba(255,255,255,.14); color:#fff; border-color: rgba(255,255,255,.32); }}
@@ -143,7 +146,7 @@ div[data-baseweb="select"] > div {{ min-height:2.125rem; }}
   html {{ font-size: 15px; }}
   :root {{ --B: 40rem; }}
   .st-key-hdr {{ height:auto !important; }} .kpi {{ height:auto; min-height:5.75rem; }}
-  .brand .ttl {{ font-size:1.08rem; }} .ident {{ justify-content:flex-start; text-align:left; }}
+  .brand .ttl {{ font-size:1.08rem; white-space:normal; }} .ident {{ justify-content:flex-start; text-align:left; }}
   [class*="st-key-c_"] {{ height: 27.5rem !important; }}
   [class*="st-key-t_"] {{ height:auto !important; max-height:none; }}
   .kpis {{ grid-template-columns: repeat(2, minmax(0,1fr)) !important; }}

@@ -11,7 +11,7 @@ import streamlit as st
 
 from satria.core import PULAU, ROOT, b64, muat, pilih
 
-st.set_page_config(page_title="SATRIA · Membaca Kemiskinan dari Luar Angkasa", page_icon=str(ROOT / "assets" / "satria_logo.svg"),
+st.set_page_config(page_title="SATRIA · Sistem Analitik Citra Satelit untuk Deteksi Dini dan Prioritas Intervensi Kemiskinan", page_icon=str(ROOT / "assets" / "satria_logo.svg"),
                    layout="wide", initial_sidebar_state="collapsed")
 
 from satria import (style, t1_ringkasan, t2_masalah, t3_peta, t4_lab, t5_xai, t6_prioritas, t7_profil,  # noqa: E402
@@ -33,12 +33,14 @@ HAL = {
 }
 
 with st.container(key="hdr"):
-    a, b = st.columns([3.1, 1], vertical_alignment="center")
+    a, b = st.columns([3.35, 1], vertical_alignment="center")
     a.html(f"""<div class='brand'><img class='logo' src='data:image/svg+xml;base64,{b64("assets/satria_logo.svg")}' alt='Logo SATRIA'>
       <div><div class='eyebrow'>AI &amp; Coding Dashboard Challenge 2026 · Sosial dan Kependudukan</div>
-      <div class='ttl'>SATRIA <span>·</span> Membaca Kemiskinan 514 Kabupaten/Kota dari Luar Angkasa</div>
-      <div class='sub'>Citra satelit + machine learning yang dapat dijelaskan → peta, deteksi dini, dan prioritas intervensi kemiskinan</div></div></div>""")
-    b.html(f"""<div class='ident'><div><div class='nm'>Tim Pejuang Skripsi</div><div class='nim'>Nabhan Athallah · Maulidia Destariani</div>
+      <div class='ttl' title='SATRIA: Sistem Analitik Citra Satelit dan Machine Learning untuk Deteksi Dini serta Prioritas Intervensi Kemiskinan di 514 Kabupaten/Kota'>SATRIA <span>·</span> <em>Sistem Analitik Citra Satelit dan Machine Learning untuk Deteksi Dini serta Prioritas Intervensi Kemiskinan di 514 Kabupaten/Kota</em></div>
+      <div class='sub'><b>S</b>atelit untuk <b>A</b>nalitik <b>T</b>erpadu <b>R</b>isiko &amp; <b>I</b>ntervensi <b>A</b>ntikemiskinan
+      · membaca kemiskinan dari luar angkasa</div></div></div>""")
+    b.html(f"""<div class='ident'><div><div class='nm'>Tim Pejuang Skripsi</div>
+      <div class='nim'>Nabhan Athallah · 222313272</div><div class='nim'>Maulidia Destariani · 222313201</div>
       <div class='kp'>Politeknik Statistika STIS</div></div><img src='data:image/png;base64,{b64("assets/logo_stis_128.png")}' alt='Logo Politeknik Statistika STIS'></div>""")
     n1, n2 = st.columns([4.2, 1], vertical_alignment="center")
     with n1:

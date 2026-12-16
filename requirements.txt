@@ -1,4 +1,4 @@
-# Dependensi aplikasi (pilih Python 3.12 atau 3.13 saat deploy di Streamlit Community Cloud)
+# Dependensi dashboard SATRIA (Python 3.12)
 streamlit==1.68.0
 plotly==7.2.0
 pandas==3.0.5

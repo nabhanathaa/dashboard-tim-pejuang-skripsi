@@ -1,12 +1,13 @@
 # -*- coding: utf-8 -*-
 """Naskah voice-over yang sinkron dengan video demo → SRT + JSON (dipakai docs/naskah.js untuk DOCX/PDF)."""
 import json
+import os
 from pathlib import Path
 
 REC = Path("/tmp/rec")
-OUT = Path("/home/claude/video_out")
+OUT = Path(os.environ.get("SATRIA_VIDEO_OUT", Path(__file__).resolve().parents[2] / "video"))
 NASKAH = {
-    "Pembuka (kartu judul)": "Maret 2026, 22,93 juta penduduk Indonesia masih miskin. Kenalkan SATRIA: membaca kemiskinan dari luar angkasa.",
+    "Pembuka (kartu judul)": "Maret 2026, 22,93 juta penduduk Indonesia masih miskin. Kenalkan SATRIA: sistem analitik citra satelit untuk deteksi dini kemiskinan.",
     "Ringkasan — KPI & peta": "Masalahnya, angka kemiskinan kabupaten/kota baru terbit delapan bulan setelah survei. Petanya pun timpang: dari 1,7 persen di Denpasar hingga 43,7 persen di Intan Jaya.",
     "Ringkasan — lapisan perkiraan satelit": "Ini peta yang sama, diperkirakan hanya dari citra satelit tanpa data survei. Polanya serupa: R-kuadrat 0,75.",
     "Ringkasan — kemiskinan tersembunyi (selisih)": "Selisih keduanya mengungkap kemiskinan tersembunyi. Wilayah merah lebih miskin daripada tampak fisiknya; biru lebih sejahtera daripada kondisi fisiknya.",

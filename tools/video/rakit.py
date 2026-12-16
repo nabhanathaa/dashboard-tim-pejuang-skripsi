@@ -5,11 +5,12 @@ jadwal adegan (detik pada video akhir) ke /tmp/rec/jadwal.json untuk naskah voic
 Urutan: kartu pembuka → aplikasi → kartu penutup, disambung crossfade 0,6 s.
 """
 import json
+import os
 import subprocess
 from pathlib import Path
 
 REC = Path("/tmp/rec")
-OUT = Path("/home/claude/video_out")
+OUT = Path(os.environ.get("SATRIA_VIDEO_OUT", Path(__file__).resolve().parents[2] / "video"))
 OUT.mkdir(exist_ok=True)
 XF = 0.6  # durasi crossfade
 
