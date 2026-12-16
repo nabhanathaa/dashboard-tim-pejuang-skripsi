@@ -60,7 +60,7 @@ cd pipeline && python p01_dataset.py && python p02_satelit.py && python p03_nowc
 ## Deploy (Streamlit Community Cloud)
 1. Repositori: https://github.com/nabhanathaa/dashboard-tim-pejuang-skripsi (publik).
 2. Buka https://share.streamlit.io → **Create app** → pilih repo, branch `main`, berkas utama `app.py`.
-3. **Advanced settings → Python 3.12**, custom subdomain `satria-pejuang-skripsi` → Deploy. Tautan dapat dibuka juri tanpa login.
+3. **Advanced settings → Python 3.12**, custom subdomain `dashboard-tim-pejuang-skripsi` → Deploy. Tautan dapat dibuka juri tanpa login.
 4. Agar tidak "tertidur" sebelum pengumuman (22 Des 2026), buka tautan minimal sekali sehari.
 
 ## Sumber data

@@ -55,7 +55,7 @@ const doc = new Document({
       H1("1. Checklist pengumpulan (sesuai guidebook)"),
       tbl([3400, 4038, 2200], [
         ["Berkas / syarat", "File / keterangan", "Status"],
-        ["Tautan dashboard tanpa izin khusus", "https://satria-pejuang-skripsi.streamlit.app (setelah deploy)", "Deploy (langkah 2)"],
+        ["Tautan dashboard tanpa izin khusus", "https://dashboard-tim-pejuang-skripsi.streamlit.app (setelah deploy)", "Deploy (langkah 2)"],
         ["Ringkasan proyek ≤ 3 hlm PDF", "RINGKASAN_PejuangSkripsi_PolstatSTIS.pdf (3 hlm, TNR 12, spasi 1,5)", "Siap"],
         ["Dataset / tautan sumber", "Folder raw/ di repo GitHub + tab Metodologi", "Siap setelah push"],
         ["Video demo", "DEMO_SATRIA_PejuangSkripsi.mp4 (sudah direkam) + voice-over dari NASKAH_VoiceOver", "Isi suara, unggah"],
@@ -71,7 +71,7 @@ const doc = new Document({
       li([r("Buka terminal di folder "), b("SATRIA_Dashboard"), r(", lalu jalankan: "), b("git init"), r(" → "), b("git add ."), r(" → "), b("git commit -m \"SATRIA dashboard\""), r(" → "), b("git branch -M main"), r(".")], "n1"),
       li([b("git remote add origin https://github.com/nabhanathaa/dashboard-tim-pejuang-skripsi.git"), r(" → "), b("git push -u origin main"), r(".")], "n1"),
       li([r("Buka "), b("share.streamlit.io"), r(" → Create app → repo "), b("dashboard-tim-pejuang-skripsi"), r(", branch main, file "), b("app.py"), r(".")], "n1"),
-      li([b("Advanced settings"), r(": Python 3.12; custom subdomain "), b("satria-pejuang-skripsi"), r(" (agar sama dengan dokumen). Deploy.")], "n1"),
+      li([b("Advanced settings"), r(": Python 3.12; App URL "), b("dashboard-tim-pejuang-skripsi"), r(" (sudah dipakai). Deploy.")], "n1"),
       li([r("Uji di HP & laptop teman (mode penyamaran) bahwa tautan terbuka tanpa login; buka minimal sekali sehari sampai 22 Desember agar aplikasi tidak tertidur.")], "n1"),
 
       H1("3. Video demo"),

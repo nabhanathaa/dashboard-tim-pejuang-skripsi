@@ -5,7 +5,7 @@ const {
   BorderStyle, ShadingType, LevelFormat, ExternalHyperlink, Footer, PageNumber,
 } = require("docx");
 
-const URL_APP = process.env.URL_APP || "https://satria-pejuang-skripsi.streamlit.app";
+const URL_APP = process.env.URL_APP || "https://dashboard-tim-pejuang-skripsi.streamlit.app";
 const URL_GIT = process.env.URL_GIT || "https://github.com/nabhanathaa/dashboard-tim-pejuang-skripsi";
 const F = "Times New Roman";
 const SP = { line: 360, before: 0, after: 60 };          // spasi 1,5

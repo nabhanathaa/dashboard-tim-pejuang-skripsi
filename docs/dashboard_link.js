@@ -5,7 +5,7 @@ const {
   ShadingType, ExternalHyperlink, VerticalAlign,
 } = require("docx");
 
-const URL_APP = process.env.URL_APP || "https://satria-pejuang-skripsi.streamlit.app";
+const URL_APP = process.env.URL_APP || "https://dashboard-tim-pejuang-skripsi.streamlit.app";
 const URL_GIT = process.env.URL_GIT || "https://github.com/nabhanathaa/dashboard-tim-pejuang-skripsi";
 const URL_VID = process.env.URL_VID || "[tempel tautan video demo YouTube/Google Drive di sini]";
 const URL_DATA = process.env.URL_DATA || "https://github.com/nabhanathaa/dashboard-tim-pejuang-skripsi/tree/main/raw";

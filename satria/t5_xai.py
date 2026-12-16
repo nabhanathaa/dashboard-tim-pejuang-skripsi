@@ -26,7 +26,7 @@ def render(c):
                "Rata-rata |SHAP| = besar pengaruh fitur terhadap perkiraan P0 (poin persen). Merah: makin tinggi nilainya → makin miskin; "
                "biru: makin tinggi → makin sejahtera.", ("XAI", "SHAP"))
         imp = pd.DataFrame({"f": S.columns, "v": np.abs(S).mean().values})
-        imp["arah"] = [pd.Series(X[f].values).corr(pd.Series(S[f].values), method="spearman") if X[f].std() > 0 else 0 for f in imp.f]
+        imp["arah"] = [pd.Series(X[f].values).rank().corr(pd.Series(S[f].values).rank()) if X[f].std() > 0 else 0 for f in imp.f]
         imp = imp.sort_values("v", ascending=True).tail(16)
         imp["nm"] = [f"{lab[f][0]}" for f in imp.f]
         imp["kel"] = [lab[f][1] for f in imp.f]
