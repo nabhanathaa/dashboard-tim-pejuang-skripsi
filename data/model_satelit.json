@@ -1,0 +1,641 @@
+{
+ "gee": true,
+ "tahun": 2026,
+ "n": 514,
+ "n_fitur": 21,
+ "fitur": [
+  "ln_luas",
+  "is_kota",
+  "lat",
+  "lon",
+  "ln_cahaya_pk",
+  "cahaya_lit",
+  "ln_cahaya_rata",
+  "g_cahaya",
+  "ln_padat",
+  "acc_kota",
+  "elev",
+  "slope",
+  "hutan",
+  "lc_tani",
+  "lc_basah",
+  "terbangun",
+  "g_terbangun",
+  "ndvi",
+  "lst",
+  "hujan",
+  "no2"
+ ],
+ "label": {
+  "ln_luas": [
+   "Luas wilayah (ln)",
+   "Lokasi",
+   "ln km²"
+  ],
+  "is_kota": [
+   "Status kota",
+   "Lokasi",
+   "1 = kota"
+  ],
+  "lat": [
+   "Posisi utara–selatan (lintang)",
+   "Lokasi",
+   "derajat"
+  ],
+  "lon": [
+   "Posisi barat–timur (bujur)",
+   "Lokasi",
+   "derajat"
+  ],
+  "ln_cahaya_pk": [
+   "Cahaya malam per kapita (ln)",
+   "Cahaya malam",
+   "ln nW/cm²/sr per 1.000 jiwa"
+  ],
+  "cahaya_lit": [
+   "Luas wilayah menyala",
+   "Cahaya malam",
+   "% luas"
+  ],
+  "ln_cahaya_rata": [
+   "Intensitas cahaya rata-rata (ln)",
+   "Cahaya malam",
+   "ln nW/cm²/sr"
+  ],
+  "g_cahaya": [
+   "Pertumbuhan cahaya sejak 2020",
+   "Cahaya malam",
+   "% log-beda"
+  ],
+  "ln_padat": [
+   "Kepadatan penduduk (ln)",
+   "Permukiman",
+   "ln jiwa/km²"
+  ],
+  "acc_kota": [
+   "Waktu tempuh ke kota (ln)",
+   "Akses & layanan",
+   "ln menit, tertimbang penduduk"
+  ],
+  "elev": [
+   "Elevasi rata-rata",
+   "Bentang alam",
+   "m dpl"
+  ],
+  "slope": [
+   "Kemiringan lereng",
+   "Bentang alam",
+   "derajat"
+  ],
+  "hutan": [
+   "Tutupan pohon/hutan",
+   "Bentang alam",
+   "% luas (WorldCover 2021)"
+  ],
+  "lc_tani": [
+   "Lahan pertanian",
+   "Bentang alam",
+   "% luas"
+  ],
+  "lc_basah": [
+   "Lahan basah/mangrove",
+   "Bentang alam",
+   "% luas"
+  ],
+  "terbangun": [
+   "Kawasan terbangun",
+   "Permukiman",
+   "% luas"
+  ],
+  "g_terbangun": [
+   "Pertumbuhan kawasan terbangun 2020–25",
+   "Permukiman",
+   "% log-beda"
+  ],
+  "ndvi": [
+   "Kehijauan vegetasi (NDVI)",
+   "Iklim & vegetasi",
+   "indeks"
+  ],
+  "lst": [
+   "Suhu permukaan siang",
+   "Iklim & vegetasi",
+   "°C"
+  ],
+  "hujan": [
+   "Curah hujan tahunan",
+   "Iklim & vegetasi",
+   "mm/tahun"
+  ],
+  "no2": [
+   "NO₂ troposfer (aktivitas industri)",
+   "Iklim & vegetasi",
+   "µmol/m²"
+  ]
+ },
+ "terbaik": "LightGBM",
+ "r2_tanpa_koordinat": 0.5900026231240663,
+ "model": [
+  {
+   "skenario": "A",
+   "model": "Baseline (rata-rata)",
+   "n": 514,
+   "mae": 4.836532126932845,
+   "rmse": 6.7904076297147515,
+   "r2": -0.03129708477968873,
+   "rho": -0.6309483649710176,
+   "bias": 0.021812366008234496
+  },
+  {
+   "skenario": "B",
+   "model": "Baseline (rata-rata)",
+   "n": 514,
+   "mae": 4.768250027713179,
+   "rmse": 6.715000358263776,
+   "r2": -0.008519218801003925,
+   "rho": -0.15766701427038737,
+   "bias": -0.0006449367319102079
+  },
+  {
+   "skenario": "A",
+   "model": "Regresi Ridge (log)",
+   "n": 514,
+   "mae": 3.7214529383355295,
+   "rmse": 5.297111999169074,
+   "r2": 0.3724181003709617,
+   "rho": 0.4751060398447626,
+   "bias": -1.1418999513596306
+  },
+  {
+   "skenario": "B",
+   "model": "Regresi Ridge (log)",
+   "n": 514,
+   "mae": 3.3040623018787216,
+   "rmse": 4.702510935859888,
+   "r2": 0.5054027164585924,
+   "rho": 0.6096000651467278,
+   "bias": -0.9685974235051941
+  },
+  {
+   "skenario": "A",
+   "model": "Random Forest",
+   "n": 514,
+   "mae": 3.233215923177072,
+   "rmse": 4.413387041536227,
+   "r2": 0.564351593911617,
+   "rho": 0.6250857914416903,
+   "bias": -0.06970609716446734
+  },
+  {
+   "skenario": "B",
+   "model": "Random Forest",
+   "n": 514,
+   "mae": 2.507754611264208,
+   "rmse": 3.4232088529978513,
+   "r2": 0.7379049060383858,
+   "rho": 0.7964903886549632,
+   "bias": 0.061885575967206355
+  },
+  {
+   "skenario": "A",
+   "model": "LightGBM",
+   "n": 514,
+   "mae": 3.1954130288222613,
+   "rmse": 4.370781965503197,
+   "r2": 0.5727221464392694,
+   "rho": 0.6397389152243987,
+   "bias": -0.18935403475332221
+  },
+  {
+   "skenario": "B",
+   "model": "LightGBM",
+   "n": 514,
+   "mae": 2.407584472642249,
+   "rmse": 3.318087356565283,
+   "r2": 0.7537548248955772,
+   "rho": 0.8090295751315651,
+   "bias": 0.0436284891946943
+  },
+  {
+   "skenario": "A",
+   "model": "Ensembel RF + LightGBM",
+   "n": 514,
+   "mae": 3.16321391506476,
+   "rmse": 4.339065159022625,
+   "r2": 0.5789007749354985,
+   "rho": 0.6427539401782928,
+   "bias": -0.1295300659588948
+  },
+  {
+   "skenario": "B",
+   "model": "Ensembel RF + LightGBM",
+   "n": 514,
+   "mae": 2.4164249948525525,
+   "rmse": 3.311906739175484,
+   "r2": 0.7546713346668916,
+   "rho": 0.8101254698519765,
+   "bias": 0.05275703258095029
+  },
+  {
+   "skenario": "C",
+   "model": "Ensembel RF + LightGBM",
+   "n": 514,
+   "mae": 2.547660157284045,
+   "rmse": 3.6150854675308404,
+   "r2": 0.7076997162171597,
+   "rho": 0.8203219786697898,
+   "bias": -0.09233490479146392
+  }
+ ],
+ "ketepatan_kuintil": {
+  "A": 0.5631067961165048,
+  "B": 0.6601941747572816,
+  "C": 0.6796116504854369
+ },
+ "ablasi": [
+  {
+   "kelompok": "Cahaya malam",
+   "n_fitur": 4,
+   "r2_tanpa": 0.7382892201836456,
+   "turun_r2": 0.015465604711931591
+  },
+  {
+   "kelompok": "Permukiman",
+   "n_fitur": 3,
+   "r2_tanpa": 0.743898468196283,
+   "turun_r2": 0.009856356699294189
+  },
+  {
+   "kelompok": "Iklim & vegetasi",
+   "n_fitur": 4,
+   "r2_tanpa": 0.7443846970669392,
+   "turun_r2": 0.009370127828637997
+  },
+  {
+   "kelompok": "Akses & layanan",
+   "n_fitur": 1,
+   "r2_tanpa": 0.7454929054107784,
+   "turun_r2": 0.008261919484798819
+  },
+  {
+   "kelompok": "Bentang alam",
+   "n_fitur": 5,
+   "r2_tanpa": 0.7486205003327278,
+   "turun_r2": 0.005134324562849457
+  }
+ ],
+ "q90_log": 0.5464205532788489,
+ "cakupan": 0.9007782101167315,
+ "cakupan_pulau": {
+  "Bali-Nusa Tenggara": 0.805,
+  "Jawa": 0.941,
+  "Kalimantan": 0.875,
+  "Maluku": 0.667,
+  "Papua": 0.929,
+  "Sulawesi": 0.926,
+  "Sumatera": 0.916
+ },
+ "stabilitas": {
+  "latih": "2024",
+  "uji": "2026",
+  "n": 514,
+  "mae": 3.5223165462922155,
+  "rmse": 4.374672077252068,
+  "r2": 0.5719612307523795,
+  "rho": 0.7289801279797815,
+  "bias": 2.2224067474608264
+ },
+ "shap_base": 10.094327982326831,
+ "importance": [
+  {
+   "fitur": "lon",
+   "mean_abs_shap": 1.9126010768343549,
+   "label": "Posisi barat–timur (bujur)",
+   "kelompok": "Lokasi",
+   "arah": 0.02333424131141196
+  },
+  {
+   "fitur": "lat",
+   "mean_abs_shap": 1.1498279539616907,
+   "label": "Posisi utara–selatan (lintang)",
+   "kelompok": "Lokasi",
+   "arah": -0.8441938709577088
+  },
+  {
+   "fitur": "ln_cahaya_pk",
+   "mean_abs_shap": 0.5754591256834524,
+   "label": "Cahaya malam per kapita (ln)",
+   "kelompok": "Cahaya malam",
+   "arah": -0.8925300560693376
+  },
+  {
+   "fitur": "terbangun",
+   "mean_abs_shap": 0.5287132075436415,
+   "label": "Kawasan terbangun",
+   "kelompok": "Permukiman",
+   "arah": -0.911105352041202
+  },
+  {
+   "fitur": "ndvi",
+   "mean_abs_shap": 0.5283327133209187,
+   "label": "Kehijauan vegetasi (NDVI)",
+   "kelompok": "Iklim & vegetasi",
+   "arah": 0.7592809776666329
+  },
+  {
+   "fitur": "hujan",
+   "mean_abs_shap": 0.5070992943146934,
+   "label": "Curah hujan tahunan",
+   "kelompok": "Iklim & vegetasi",
+   "arah": -0.3330898803302566
+  },
+  {
+   "fitur": "cahaya_lit",
+   "mean_abs_shap": 0.3341842785222947,
+   "label": "Luas wilayah menyala",
+   "kelompok": "Cahaya malam",
+   "arah": -0.39824649630072395
+  },
+  {
+   "fitur": "lc_tani",
+   "mean_abs_shap": 0.3259049033348607,
+   "label": "Lahan pertanian",
+   "kelompok": "Bentang alam",
+   "arah": 0.06554160252812563
+  },
+  {
+   "fitur": "ln_cahaya_rata",
+   "mean_abs_shap": 0.2964511961529774,
+   "label": "Intensitas cahaya rata-rata (ln)",
+   "kelompok": "Cahaya malam",
+   "arah": -0.8239837049932378
+  },
+  {
+   "fitur": "no2",
+   "mean_abs_shap": 0.28605195845548415,
+   "label": "NO₂ troposfer (aktivitas industri)",
+   "kelompok": "Iklim & vegetasi",
+   "arah": 0.08191954960752593
+  },
+  {
+   "fitur": "is_kota",
+   "mean_abs_shap": 0.26524205044626264,
+   "label": "Status kota",
+   "kelompok": "Lokasi",
+   "arah": -0.6803901746480217
+  },
+  {
+   "fitur": "ln_luas",
+   "mean_abs_shap": 0.21284235929237844,
+   "label": "Luas wilayah (ln)",
+   "kelompok": "Lokasi",
+   "arah": 0.23116437032162085
+  },
+  {
+   "fitur": "elev",
+   "mean_abs_shap": 0.1918737340532728,
+   "label": "Elevasi rata-rata",
+   "kelompok": "Bentang alam",
+   "arah": -0.6793494193469142
+  },
+  {
+   "fitur": "acc_kota",
+   "mean_abs_shap": 0.18408143308487956,
+   "label": "Waktu tempuh ke kota (ln)",
+   "kelompok": "Akses & layanan",
+   "arah": -0.2917827420568567
+  },
+  {
+   "fitur": "slope",
+   "mean_abs_shap": 0.1818129472825237,
+   "label": "Kemiringan lereng",
+   "kelompok": "Bentang alam",
+   "arah": 0.5272820460479648
+  },
+  {
+   "fitur": "lc_basah",
+   "mean_abs_shap": 0.1782601720426921,
+   "label": "Lahan basah/mangrove",
+   "kelompok": "Bentang alam",
+   "arah": -0.35906800542349476
+  },
+  {
+   "fitur": "g_cahaya",
+   "mean_abs_shap": 0.17626561079790246,
+   "label": "Pertumbuhan cahaya sejak 2020",
+   "kelompok": "Cahaya malam",
+   "arah": 0.26123936676940546
+  },
+  {
+   "fitur": "ln_padat",
+   "mean_abs_shap": 0.16444787044070086,
+   "label": "Kepadatan penduduk (ln)",
+   "kelompok": "Permukiman",
+   "arah": -0.6110411909853011
+  },
+  {
+   "fitur": "g_terbangun",
+   "mean_abs_shap": 0.14061759243746202,
+   "label": "Pertumbuhan kawasan terbangun 2020–25",
+   "kelompok": "Permukiman",
+   "arah": -0.430592764379447
+  },
+  {
+   "fitur": "lst",
+   "mean_abs_shap": 0.12670670826591157,
+   "label": "Suhu permukaan siang",
+   "kelompok": "Iklim & vegetasi",
+   "arah": 0.6449485963995157
+  },
+  {
+   "fitur": "hutan",
+   "mean_abs_shap": 0.10729158389576149,
+   "label": "Tutupan pohon/hutan",
+   "kelompok": "Bentang alam",
+   "arah": 0.17694301233546764
+  }
+ ],
+ "tipologi": {
+  "k": 3,
+  "silhouette": {
+   "2": 0.30038702549223156,
+   "3": 0.25656539498736214,
+   "4": 0.25780366252388665,
+   "5": 0.19586089731312997,
+   "6": 0.2082955585822927
+  },
+  "profil_shap": {
+   "0": {
+    "ln_luas": 0.027388552222067136,
+    "is_kota": 0.09435730760572933,
+    "ln_cahaya_pk": 2.002039376321889,
+    "cahaya_lit": 2.038425776663622,
+    "ln_cahaya_rata": 0.44688230121092404,
+    "g_cahaya": 0.34999452239717255,
+    "ln_padat": 0.2275161930676599,
+    "acc_kota": -0.5529254093989607,
+    "elev": 0.09650744284643001,
+    "slope": 0.1311370903455329,
+    "hutan": -0.008033735037702452,
+    "lc_tani": 1.590673409175849,
+    "lc_basah": 0.05308607138096181,
+    "terbangun": 1.401299410396248,
+    "g_terbangun": 0.027334020205118676,
+    "ndvi": 0.16606586257892963,
+    "lst": 0.17150993698012568,
+    "hujan": 0.06638386480779836,
+    "no2": 0.4281678114588123
+   },
+   "1": {
+    "ln_luas": 0.16016535963383913,
+    "is_kota": 0.18479549801718592,
+    "ln_cahaya_pk": 0.36731460130592014,
+    "cahaya_lit": -0.028143914195495726,
+    "ln_cahaya_rata": 0.239823212929037,
+    "g_cahaya": 0.01780778927647298,
+    "ln_padat": 0.11386387097888179,
+    "acc_kota": 0.10115904935522306,
+    "elev": -0.06374072733729912,
+    "slope": 0.0893473561706476,
+    "hutan": 0.07190020505005397,
+    "lc_tani": -0.0077682541710363,
+    "lc_basah": 0.02914320967479794,
+    "terbangun": 0.4381262158444062,
+    "g_terbangun": 0.03486502582331054,
+    "ndvi": 0.6034392841534569,
+    "lst": -0.05994831601056775,
+    "hujan": 0.5215524969021147,
+    "no2": 0.009856911232720266
+   },
+   "2": {
+    "ln_luas": -0.054973510345832734,
+    "is_kota": -0.05555448871720219,
+    "ln_cahaya_pk": -0.39553016762188375,
+    "cahaya_lit": -0.1778540331260639,
+    "ln_cahaya_rata": -0.19145438121306288,
+    "g_cahaya": -0.0470485758350291,
+    "ln_padat": 0.009674239657151583,
+    "acc_kota": 0.032022382874814126,
+    "elev": 0.012262395397604832,
+    "slope": -0.07629497780907202,
+    "hutan": 0.00506896621283069,
+    "lc_tani": -0.14126323132090055,
+    "lc_basah": -0.011116586559381378,
+    "terbangun": -0.2338523595002907,
+    "g_terbangun": -0.025770744355255316,
+    "ndvi": -0.2891096678270144,
+    "lst": -0.0038451723488053956,
+    "hujan": -0.23807887993895013,
+    "no2": -0.04373244392091864
+   }
+  },
+  "profil_x": {
+   "0": {
+    "ln_luas": 8.699628075121788,
+    "is_kota": 0.0,
+    "ln_cahaya_pk": 0.34906738666955833,
+    "cahaya_lit": 0.11121841437203,
+    "ln_cahaya_rata": 0.0014992899719360282,
+    "g_cahaya": 61.69426949641239,
+    "ln_padat": 2.70805020110221,
+    "acc_kota": 7.039017320408711,
+    "elev": 1127.0521333931242,
+    "slope": 7.770279951564586,
+    "hutan": 96.2433227027054,
+    "lc_tani": 0.00019110001515310705,
+    "lc_basah": 0.67791793972588,
+    "terbangun": 0.0,
+    "g_terbangun": 0.0,
+    "ndvi": 0.7482067066256376,
+    "lst": 20.75241446687731,
+    "hujan": 2860.867755707173,
+    "no2": 4.51072591676895
+   },
+   "1": {
+    "ln_luas": 7.781503268261114,
+    "is_kota": 0.0,
+    "ln_cahaya_pk": 1.5793011544074678,
+    "cahaya_lit": 4.5065134051677,
+    "ln_cahaya_rata": 0.0668576896323238,
+    "g_cahaya": 41.66952656520335,
+    "ln_padat": 4.454493299812706,
+    "acc_kota": 5.231652190450351,
+    "elev": 340.31719269365226,
+    "slope": 4.387482663051535,
+    "hutan": 89.87071832570737,
+    "lc_tani": 1.345299077567595,
+    "lc_basah": 0.412222432688915,
+    "terbangun": 0.032084356718214725,
+    "g_terbangun": 0.06394359190862176,
+    "ndvi": 0.7609259823714645,
+    "lst": 25.298759739113503,
+    "hujan": 1846.5829084934433,
+    "no2": 8.843734965317807
+   },
+   "2": {
+    "ln_luas": 7.256036090562458,
+    "is_kota": 0.0,
+    "ln_cahaya_pk": 2.379300663772242,
+    "cahaya_lit": 38.97864044491612,
+    "ln_cahaya_rata": 0.6251459579538137,
+    "g_cahaya": 34.03934822945249,
+    "ln_padat": 6.220590170099739,
+    "acc_kota": 3.6411399911017335,
+    "elev": 166.8923410453121,
+    "slope": 1.6403980724106315,
+    "hutan": 73.91221509477222,
+    "lc_tani": 6.26370929318395,
+    "lc_basah": 0.25751015219168,
+    "terbangun": 0.4769953946033511,
+    "g_terbangun": 1.2039377649216476,
+    "ndvi": 0.6527987276397983,
+    "lst": 26.637752316200185,
+    "hujan": 2067.339591433687,
+    "no2": 16.30194752464987
+   }
+  },
+  "n": {
+   "0": 27,
+   "1": 156,
+   "2": 331
+  },
+  "p0": {
+   "0": 28.607777777777777,
+   "1": 13.16275641025641,
+   "2": 7.166344410876133
+  }
+ },
+ "moran": {
+  "I_p0": 0.7585400505338971,
+  "p_p0": 0.001,
+  "I_res": 0.03511471712351887,
+  "p_res": 0.055
+ },
+ "lisa_n": {
+  "Tidak signifikan": 289,
+  "Kantong sejahtera (LL)": 146,
+  "Kantong miskin (HH)": 69,
+  "Pulau miskin di tengah sejahtera (HL)": 7,
+  "Pulau sejahtera di tengah miskin (LH)": 3
+ },
+ "n_status": {
+  "Sesuai citra satelit": 458,
+  "Lebih miskin dari citra satelit": 29,
+  "Lebih sejahtera dari citra satelit": 27
+ },
+ "alphaearth": {
+  "n_dim": 64,
+  "tahun": 2024,
+  "sumber": "GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL (Google DeepMind AlphaEarth Foundations)",
+  "r2": 0.7669123458118516,
+  "rho": 0.8183946302200432,
+  "r2_saja": 0.6548535477012829,
+  "rho_saja": 0.7717809075705139,
+  "r2_dasar": 0.7537548248955772,
+  "r2_A_dasar": 0.5727221464392694,
+  "r2_A_gabung": 0.5597877000650446,
+  "rho_A_dasar": 0.6397389152243987,
+  "rho_A_gabung": 0.6188144971209906,
+  "keputusan": "Tidak dipakai di model utama: naik +0,01 di skenario B tetapi turun di skenario A (provinsi tanpa data)."
+ }
+}

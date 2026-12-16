@@ -1,0 +1,23 @@
+[theme]
+base = "light"
+primaryColor = "#1f5fbf"
+backgroundColor = "#f3f5f9"
+secondaryBackgroundColor = "#eef2f8"
+textColor = "#121c30"
+font = "Plus Jakarta Sans:https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap, sans-serif"
+baseFontSize = 14
+baseRadius = "0.6rem"
+borderColor = "#dbe2ec"
+showWidgetBorder = true
+
+[server]
+headless = true
+runOnSave = false
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false

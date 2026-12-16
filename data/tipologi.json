@@ -1,0 +1,244 @@
+{
+ "nama": {
+  "0": "Pedalaman Gelap & Terisolasi",
+  "1": "Perdesaan Hijau Minim Cahaya",
+  "2": "Wilayah Terang & Terhubung"
+ },
+ "ciri": {
+  "0": "Hampir tanpa cahaya malam dan kawasan terbangun, berada di dataran tinggi berlereng curam yang tertutup hutan, dengan waktu tempuh ke kota berjam-jam. Kemiskinan di sini bersifat struktural dan berakar pada keterisolasian.",
+  "1": "Vegetasi hijau dan curah hujan tinggi, tetapi cahaya malam dan permukiman masih tipis. Ekonominya bertumpu pada pertanian/perkebunan subsisten dengan nilai tambah rendah dan rentan terhadap guncangan iklim.",
+  "2": "Terang, padat, terbangun, dan dekat dengan kota. Persentase miskinnya rendah, tetapi karena penduduknya besar, di sinilah sebagian besar orang miskin Indonesia tinggal — tersebar di antara warga yang tidak miskin."
+ },
+ "rekom": {
+  "0": [
+   "<b>Konektivitas dulu:</b> jalan penghubung, angkutan perintis, dan internet desa.",
+   "<b>Listrik desa</b> (PLN/PLTS off-grid) — kemajuannya terpantau dari cahaya malam.",
+   "<b>Layanan menjemput warga:</b> puskesmas keliling, guru & nakes afirmasi, DTSEN door-to-door.",
+   "<b>Afirmasi fiskal</b> (Otsus/DAK) dikunci pada target layanan dasar."
+  ],
+  "1": [
+   "<b>Produktivitas & nilai tambah:</b> irigasi, benih, pascapanen, hilirisasi via BUMDes.",
+   "<b>Akses pasar:</b> jalan usaha tani, sentra logistik, KUR petani/nelayan.",
+   "<b>Ketahanan iklim:</b> asuransi tani & bansos adaptif terpicu anomali hujan satelit.",
+   "<b>Padat karya</b> di luar musim panen untuk menahan kerentanan musiman."
+  ],
+  "2": [
+   "<b>Targetkan rumah tangga, bukan wilayah:</b> verifikasi DTSEN berkala.",
+   "<b>Perlindungan sosial adaptif</b> & jaminan sosial pekerja informal kota.",
+   "<b>Vokasi & penempatan kerja</b> terhubung industri dan jasa sekitar.",
+   "<b>Tekan biaya hidup:</b> hunian terjangkau, transportasi publik, harga pangan."
+  ]
+ },
+ "statistik": {
+  "0": {
+   "n": 27,
+   "n_kota": 0,
+   "p0_rata": 28.607777777777777,
+   "p0_median": 28.28,
+   "miskin_juta": 0.9454891312,
+   "pangsa_miskin": 0.0404498759867705,
+   "penduduk_juta": 3.241312,
+   "pulau": {
+    "Papua": 24,
+    "Sumatera": 1,
+    "Kalimantan": 1,
+    "Maluku": 1
+   },
+   "contoh": [
+    "Kabupaten Intan Jaya",
+    "Kabupaten Supiori",
+    "Kabupaten Puncak Jaya",
+    "Kabupaten Paniai"
+   ],
+   "median_fitur": {
+    "cahaya_lit": 0.11121841437203,
+    "terbangun": 0.0,
+    "acc_kota": 7.039017320408711,
+    "elev": 1127.0521333931242,
+    "slope": 7.770279951564586,
+    "hutan": 96.2433227027054,
+    "lc_tani": 0.00019110001515310705,
+    "ndvi": 0.7482067066256376,
+    "hujan": 2860.867755707173,
+    "no2": 4.51072591676895
+   },
+   "median_nasional": {
+    "cahaya_lit": 12.277424436540525,
+    "terbangun": 0.10480600929800835,
+    "acc_kota": 4.4035997672360905,
+    "elev": 235.33946059658751,
+    "slope": 2.6518952222096726,
+    "hutan": 82.09351123581877,
+    "lc_tani": 2.1679704495986805,
+    "ndvi": 0.6892804658810854,
+    "hujan": 2059.580142977359,
+    "no2": 12.27586480256846
+   },
+   "pendorong": [
+    {
+     "fitur": "cahaya_lit",
+     "label": "Luas wilayah menyala",
+     "shap": 2.038425776663622
+    },
+    {
+     "fitur": "ln_cahaya_pk",
+     "label": "Cahaya malam per kapita (ln)",
+     "shap": 2.002039376321889
+    },
+    {
+     "fitur": "lc_tani",
+     "label": "Lahan pertanian",
+     "shap": 1.590673409175849
+    },
+    {
+     "fitur": "terbangun",
+     "label": "Kawasan terbangun",
+     "shap": 1.401299410396248
+    }
+   ],
+   "turun_19_26": 3.7892592592592593
+  },
+  "1": {
+   "n": 156,
+   "n_kota": 3,
+   "p0_rata": 13.16275641025641,
+   "p0_median": 12.4,
+   "miskin_juta": 5.7203030479,
+   "pangsa_miskin": 0.24472576284470812,
+   "penduduk_juta": 44.191042,
+   "pulau": {
+    "Sumatera": 50,
+    "Sulawesi": 49,
+    "Bali-Nusa Tenggara": 25,
+    "Maluku": 12,
+    "Jawa": 10,
+    "Papua": 6,
+    "Kalimantan": 4
+   },
+   "contoh": [
+    "Kabupaten Sumba Tengah",
+    "Kabupaten Maluku Barat Daya",
+    "Kabupaten Kepulauan Yapen",
+    "Kabupaten Sabu Raijua"
+   ],
+   "median_fitur": {
+    "cahaya_lit": 4.5065134051677,
+    "terbangun": 0.032084356718214725,
+    "acc_kota": 5.231652190450351,
+    "elev": 340.31719269365226,
+    "slope": 4.387482663051535,
+    "hutan": 89.87071832570737,
+    "lc_tani": 1.345299077567595,
+    "ndvi": 0.7609259823714645,
+    "hujan": 1846.5829084934433,
+    "no2": 8.843734965317807
+   },
+   "median_nasional": {
+    "cahaya_lit": 12.277424436540525,
+    "terbangun": 0.10480600929800835,
+    "acc_kota": 4.4035997672360905,
+    "elev": 235.33946059658751,
+    "slope": 2.6518952222096726,
+    "hutan": 82.09351123581877,
+    "lc_tani": 2.1679704495986805,
+    "ndvi": 0.6892804658810854,
+    "hujan": 2059.580142977359,
+    "no2": 12.27586480256846
+   },
+   "pendorong": [
+    {
+     "fitur": "ndvi",
+     "label": "Kehijauan vegetasi (NDVI)",
+     "shap": 0.6034392841534569
+    },
+    {
+     "fitur": "hujan",
+     "label": "Curah hujan tahunan",
+     "shap": 0.5215524969021147
+    },
+    {
+     "fitur": "terbangun",
+     "label": "Kawasan terbangun",
+     "shap": 0.4381262158444062
+    },
+    {
+     "fitur": "ln_cahaya_pk",
+     "label": "Cahaya malam per kapita (ln)",
+     "shap": 0.36731460130592014
+    }
+   ],
+   "turun_19_26": 2.6183333333333327
+  },
+  "2": {
+   "n": 331,
+   "n_kota": 95,
+   "p0_rata": 7.166344410876133,
+   "p0_median": 6.41,
+   "miskin_juta": 16.7085472505,
+   "pangsa_miskin": 0.7148243611685214,
+   "penduduk_juta": 234.171445,
+   "pulau": {
+    "Jawa": 109,
+    "Sumatera": 103,
+    "Kalimantan": 51,
+    "Sulawesi": 32,
+    "Bali-Nusa Tenggara": 16,
+    "Papua": 12,
+    "Maluku": 8
+   },
+   "contoh": [
+    "Kabupaten Biak Numfor",
+    "Kabupaten Teluk Bintuni",
+    "Kabupaten Maluku Tenggara",
+    "Kota Tual"
+   ],
+   "median_fitur": {
+    "cahaya_lit": 38.97864044491612,
+    "terbangun": 0.4769953946033511,
+    "acc_kota": 3.6411399911017335,
+    "elev": 166.8923410453121,
+    "slope": 1.6403980724106315,
+    "hutan": 73.91221509477222,
+    "lc_tani": 6.26370929318395,
+    "ndvi": 0.6527987276397983,
+    "hujan": 2067.339591433687,
+    "no2": 16.30194752464987
+   },
+   "median_nasional": {
+    "cahaya_lit": 12.277424436540525,
+    "terbangun": 0.10480600929800835,
+    "acc_kota": 4.4035997672360905,
+    "elev": 235.33946059658751,
+    "slope": 2.6518952222096726,
+    "hutan": 82.09351123581877,
+    "lc_tani": 2.1679704495986805,
+    "ndvi": 0.6892804658810854,
+    "hujan": 2059.580142977359,
+    "no2": 12.27586480256846
+   },
+   "pendorong": [
+    {
+     "fitur": "ln_cahaya_pk",
+     "label": "Cahaya malam per kapita (ln)",
+     "shap": -0.39553016762188375
+    },
+    {
+     "fitur": "ndvi",
+     "label": "Kehijauan vegetasi (NDVI)",
+     "shap": -0.2891096678270144
+    },
+    {
+     "fitur": "hujan",
+     "label": "Curah hujan tahunan",
+     "shap": -0.23807887993895013
+    },
+    {
+     "fitur": "terbangun",
+     "label": "Kawasan terbangun",
+     "shap": -0.2338523595002907
+    }
+   ],
+   "turun_19_26": 1.3452870090634441
+  }
+ }
+}

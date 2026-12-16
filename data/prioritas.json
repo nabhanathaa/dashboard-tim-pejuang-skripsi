@@ -1,0 +1,101 @@
+{
+ "komponen": {
+  "p0_2026": {
+   "label": "Tingkat kemiskinan 2026",
+   "bobot": 0.25
+  },
+  "miskin_jiwa_2026": {
+   "label": "Jumlah penduduk miskin",
+   "bobot": 0.2
+  },
+  "p1": {
+   "label": "Kedalaman kemiskinan (P1)",
+   "bobot": 0.15
+  },
+  "laju_relatif": {
+   "label": "Lambatnya penurunan 2019–2026",
+   "bobot": 0.15
+  },
+  "z_residual": {
+   "label": "Kemiskinan tersembunyi (tak tampak satelit)",
+   "bobot": 0.1
+  },
+  "acc_kota_pw": {
+   "label": "Keterpencilan (waktu tempuh ke kota)",
+   "bobot": 0.15
+  }
+ },
+ "stabil_top50": 29,
+ "top10": [
+  {
+   "nama": "Kabupaten Puncak Jaya",
+   "provinsi": "Papua Tengah",
+   "p0_2026": 39.15,
+   "skor_prioritas": 95.49610894941634,
+   "peluang_top50": 1.0
+  },
+  {
+   "nama": "Kabupaten Intan Jaya",
+   "provinsi": "Papua Tengah",
+   "p0_2026": 43.74,
+   "skor_prioritas": 93.73540856031128,
+   "peluang_top50": 1.0
+  },
+  {
+   "nama": "Kabupaten Paniai",
+   "provinsi": "Papua Tengah",
+   "p0_2026": 37.51,
+   "skor_prioritas": 93.57003891050584,
+   "peluang_top50": 1.0
+  },
+  {
+   "nama": "Kabupaten Nabire",
+   "provinsi": "Papua Tengah",
+   "p0_2026": 25.02,
+   "skor_prioritas": 89.24124513618676,
+   "peluang_top50": 1.0
+  },
+  {
+   "nama": "Kabupaten Puncak",
+   "provinsi": "Papua Tengah",
+   "p0_2026": 36.67,
+   "skor_prioritas": 88.1420233463035,
+   "peluang_top50": 1.0
+  },
+  {
+   "nama": "Kabupaten Asmat",
+   "provinsi": "Papua Selatan",
+   "p0_2026": 27.48,
+   "skor_prioritas": 86.81906614785993,
+   "peluang_top50": 1.0
+  },
+  {
+   "nama": "Kabupaten Mappi",
+   "provinsi": "Papua Selatan",
+   "p0_2026": 26.65,
+   "skor_prioritas": 86.31322957198444,
+   "peluang_top50": 1.0
+  },
+  {
+   "nama": "Kabupaten Deiyai",
+   "provinsi": "Papua Tengah",
+   "p0_2026": 37.16,
+   "skor_prioritas": 83.84241245136187,
+   "peluang_top50": 1.0
+  },
+  {
+   "nama": "Kabupaten Maluku Barat Daya",
+   "provinsi": "Maluku",
+   "p0_2026": 27.49,
+   "skor_prioritas": 82.7091439688716,
+   "peluang_top50": 0.997
+  },
+  {
+   "nama": "Kabupaten Mamberamo Raya",
+   "provinsi": "Papua",
+   "p0_2026": 34.28,
+   "skor_prioritas": 82.3443579766537,
+   "peluang_top50": 0.9718
+  }
+ ]
+}
